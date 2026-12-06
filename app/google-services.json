@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058797864291",
+    "project_id": "signuprecordsapp",
+    "storage_bucket": "signuprecordsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058797864291:android:b17bd6af925b1187c93f56",
+        "android_client_info": {
+          "package_name": "com.example.signuprecordsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAWp96eSCrLD_1HN5ycqYtGBUkejV4HJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
